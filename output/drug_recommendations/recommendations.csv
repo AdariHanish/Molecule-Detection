@@ -1,0 +1,37 @@
+SMILES,InchiKey,Name,Typhoid_Level_Score,Stage,Drug_Recommendation
+[H][N-]F,QHGSASCKBOTDQS-UHFFFAOYSA-N,fluoroazanide,0.3745401188473625,Low,"Supportive therapy (ORS, fluids)"
+[P],OAICVXFJPJFONN-UHFFFAOYSA-N,phosphane,0.9507143064099162,Severe,Ciprofloxacin + Azithromycin
+F[S+]F,MZABPRZNSYSBEJ-UHFFFAOYSA-N,F[S+]F,0.7319939418114051,High,Ceftriaxone + Supportive therapy
+[H][N+],RCELGLLFWPQDDS-UHFFFAOYSA-N,[H][N+],0.5986584841970366,Medium,Azithromycin + Hydration
+[H][N-],NUENPMRHRIHXSZ-UHFFFAOYSA-N,nitrogen(1-) monohydride,0.15601864044243652,Low,"Supportive therapy (ORS, fluids)"
+[H][N-]B([H])[H],SXIUBVQCLDOZMY-UHFFFAOYSA-N,[H][N-]B([H])[H],0.15599452033620265,Low,"Supportive therapy (ORS, fluids)"
+[S],NINIDFKCEFEMDL-UHFFFAOYSA-N,sulfane,0.05808361216819946,Low,"Supportive therapy (ORS, fluids)"
+[O-],SUNFGZRUFCAYCR-UHFFFAOYSA-N,oxygen(1-),0.8661761457749352,Severe,Ciprofloxacin + Azithromycin
+F[S-],AYOGQKFVPLTXLD-UHFFFAOYSA-N,thiohypofluorite,0.6011150117432088,High,Ceftriaxone + Supportive therapy
+FF,PXGOKWXKJXAPGV-UHFFFAOYSA-N,molecular fluorine,0.7080725777960455,High,Ceftriaxone + Supportive therapy
+[H]P([H])[H],XYFCBTPGUUZFHI-UHFFFAOYSA-N,phosphane,0.020584494295802447,Low,"Supportive therapy (ORS, fluids)"
+[H]B([H])[H],UORVGPXVDQYIDP-UHFFFAOYSA-N,borane,0.9699098521619943,Severe,Ciprofloxacin + Azithromycin
+[S-],ARNUDCKQSCEIEX-UHFFFAOYSA-N,sulfur(1-),0.8324426408004217,Severe,Ciprofloxacin + Azithromycin
+[H]B([H])[N-],VFIXWRYAYZHDEA-UHFFFAOYSA-N,[H]B([H])[N-],0.21233911067827616,Low,"Supportive therapy (ORS, fluids)"
+F[S],YNAAFGQNGMFIHH-UHFFFAOYSA-N,F[S],0.18182496720710062,Low,"Supportive therapy (ORS, fluids)"
+[C],OKTJSMMVPCPJKN-UHFFFAOYSA-N,methane,0.18340450985343382,Low,"Supportive therapy (ORS, fluids)"
+[C][N-],XFXPMWWXUTWYJX-UHFFFAOYSA-N,cyanide,0.3042422429595377,Low,"Supportive therapy (ORS, fluids)"
+[H]I,XMBWDFGMSWQBCA-UHFFFAOYSA-N,iodane,0.5247564316322378,Medium,Azithromycin + Hydration
+[N-][S],OAXQFEMDGLNGOT-UHFFFAOYSA-N,sulfanylideneazanide,0.43194501864211576,Medium,Azithromycin + Hydration
+[H]B([H])[S],JYHBCTKWLXSYPZ-UHFFFAOYSA-N,[H]B([H])[S],0.2912291401980419,Low,"Supportive therapy (ORS, fluids)"
+F[C]SS[S],YWBNIUYOSLSBOU-UHFFFAOYSA-N,F[C]SS[S],0.6118528947223795,High,Ceftriaxone + Supportive therapy
+[S+],NKARKLBRYYSBBM-UHFFFAOYSA-N,[S+],0.13949386065204183,Low,"Supportive therapy (ORS, fluids)"
+[H][N+][H],QTLMMXDMXKCANI-UHFFFAOYSA-N,"azanium
+nitrogen(+1) dihydride cation",0.29214464853521815,Low,"Supportive therapy (ORS, fluids)"
+[N-],AODRJISUPXKQJP-UHFFFAOYSA-N,nitrogen(1-),0.3663618432936917,Low,"Supportive therapy (ORS, fluids)"
+[H]O[H],XLYOFNOQVPJJNP-UHFFFAOYSA-N,oxidane,0.45606998421703593,Medium,Azithromycin + Hydration
+[N+],DELRCXTYJVVNEW-UHFFFAOYSA-N,nitrogen(1+),0.7851759613930136,High,Ceftriaxone + Supportive therapy
+[H]C([H])([H])[H],VNWKTOKETHGBQD-UHFFFAOYSA-N,methane,0.19967378215835974,Low,"Supportive therapy (ORS, fluids)"
+[H]OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO[S],OPEAJOWCMXELRZ-UHFFFAOYSA-N,[H]OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO[S],0.5142344384136116,Medium,Azithromycin + Hydration
+[C][S],DXHPZXWIPWDXHJ-UHFFFAOYSA-N,methanidylidynesulfanium,0.5924145688620425,Medium,Azithromycin + Hydration
+[H][C],VRLIPUYDFBXWCH-UHFFFAOYSA-N,$l^{3}-carbane,0.046450412719997725,Low,"Supportive therapy (ORS, fluids)"
+[H]N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])[H],DEBICWYKVPXWNQ-UHFFFAOYSA-N,[H]N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])N([H])[H],0.6075448519014384,High,Ceftriaxone + Supportive therapy
+[H][N+]([H])([H])F,MRHXTMFIMUZKCF-UHFFFAOYSA-N,fluoroazanium,0.17052412368729153,Low,"Supportive therapy (ORS, fluids)"
+[H]F,KRHYYFGTRYWZRS-UHFFFAOYSA-N,fluorane,0.06505159298527952,Low,"Supportive therapy (ORS, fluids)"
+[H][N+]([H])[H],FXDYOSCCLBVICI-UHFFFAOYSA-N,[H][N+]([H])[H],0.9488855372533332,Severe,Ciprofloxacin + Azithromycin
+[H][O+],MSCUNRCIQGLERU-UHFFFAOYSA-N,oxidanylium,0.9656320330745594,Severe,Ciprofloxacin + Azithromycin

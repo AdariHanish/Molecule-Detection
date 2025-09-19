@@ -1,0 +1,64 @@
+PS:- Date-> 16-09-2025|Time-> 11:42:20|DeviceName-> HONEYS-LAPTOP|WorkingFolder-> C:\Users\honey\Desktop\molecule project
+> py lst.py     
+Total unique SMILES: 50000
+Sampled 50000 SMILES for training.
+Sampled SMILES data head:
+                                              smiles
+0  C[NH+]1CCC(NC(=O)[C@H]2CCN(c3ccc(Cl)c(Cl)c3)C2...
+1  C[C@H]1C[C@H]1C(=O)N1CCN(C(=O)NCC(C)(C)[NH+]2C...
+2   Cc1ccc([C@@H]2CSCCN2Cc2cc3cnn(C(C)C)c3nc2Cl)o1\n
+3                              C=CCc1ccccc1OC(C)=O\n
+4  C[C@@H](c1nccs1)N(C)C(=O)c1cccc(NC(=O)C2CCCC2)...
+Vocabulary size: 55
+Token to Index mapping sample: [('\n', 3), ('#', 4), ('(', 5), (')', 6), ('-', 7)]
+Train: 40000, Validation: 5000, Test: 5000
+Using device: cpu
+
+Starting model training...
+Epoch 1/6 (Training): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [06:32<00:00,  2.50s/it] 
+Epoch 1/6 (Validation): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:26<00:00,  1.32s/it] 
+Epoch 1: Train Loss = 2.2997, Train Accuracy = 0.4557, Val Loss = 1.2797, Val Accuracy = 0.7013
+Epoch 2/6 (Training): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [06:32<00:00,  2.50s/it] 
+Epoch 2/6 (Validation): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:24<00:00,  1.23s/it] 
+Epoch 2: Train Loss = 0.8023, Train Accuracy = 0.8261, Val Loss = 0.4801, Val Accuracy = 0.9065
+Epoch 3/6 (Training): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [05:33<00:00,  2.12s/it] 
+Epoch 3/6 (Validation): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:20<00:00,  1.03s/it] 
+Epoch 3: Train Loss = 0.3410, Train Accuracy = 0.9413, Val Loss = 0.2287, Val Accuracy = 0.9635
+Epoch 4/6 (Training): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [05:32<00:00,  2.12s/it] 
+Epoch 4/6 (Validation): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:21<00:00,  1.06s/it] 
+Epoch 4: Train Loss = 0.1710, Train Accuracy = 0.9756, Val Loss = 0.1191, Val Accuracy = 0.9856
+Epoch 5/6 (Training): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [05:20<00:00,  2.04s/it] 
+Epoch 5/6 (Validation): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:20<00:00,  1.04s/it] 
+Epoch 5: Train Loss = 0.0937, Train Accuracy = 0.9905, Val Loss = 0.0687, Val Accuracy = 0.9938
+Epoch 6/6 (Training): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 157/157 [05:19<00:00,  2.04s/it] 
+Epoch 6/6 (Validation): 100%|████████████████████████████████████████████████████████████████████████████████████████████| 20/20 [00:20<00:00,  1.02s/it] 
+Epoch 6: Train Loss = 0.0571, Train Accuracy = 0.9954, Val Loss = 0.0440, Val Accuracy = 0.9967
+
+Evaluating on test set...
+Test Loss=0.0439, Test Accuracy=0.9965
+
+Generating molecules in a batch of up to 5000...
+Validating and generating 3D structures: 100%|███████████████████████████████████████████████████████████████| 5000/5000 [00:00<00:00, 9941.43molecule/s]
+
+Only 46 molecules generated. Generating another batch of 5000...
+Validating and generating 3D structures: 100%|██████████████████████████████████████████████████████████████| 5000/5000 [00:00<00:00, 18254.26molecule/s]
+
+Only 75 molecules generated. Generating another batch of 5000...
+Validating and generating 3D structures: 100%|██████████████████████████████████████████████████████████████| 5000/5000 [00:00<00:00, 18139.54molecule/s]
+
+Only 101 molecules generated. Generating another batch of 5000...
+Validating and generating 3D structures: 100%|███████████████████████████████████████████████████████████████| 5000/5000 [00:00<00:00, 7870.31molecule/s]
+
+Only 136 molecules generated. Generating another batch of 5000...
+Validating and generating 3D structures: 100%|███████████████████████████████████████████████████████████████| 5000/5000 [00:00<00:00, 7673.83molecule/s]
+
+Only 170 molecules generated. Generating another batch of 5000...
+Validating and generating 3D structures: 100%|███████████████████████████████████████████████████████████████| 5000/5000 [00:01<00:00, 4490.98molecule/s]
+
+Only 196 molecules generated. Generating another batch of 5000...
+Validating and generating 3D structures: 100%|██████████████████████████████████████████████████████████████| 5000/5000 [00:00<00:00, 14468.11molecule/s]
+Successfully generated 230 unique and valid molecules with 3D structures.
+Saved annotated molecule grid with 30 unique samples at: LST output\visualizations\molecules_annotated_grid_30.png
+All outputs saved successfully.
+Saved 30 molecule images (one per file) in: LST output\images
+Example of a generated molecule name: buta-1,3-diene
